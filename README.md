@@ -151,7 +151,7 @@ This project is licensed under the [MIT License](LICENSE).
 
 ## 👨‍💻 Author
 
-Made with ❤️ by [Ankit Singh](https://github.com/ankit-singh26)
+Made with ❤️ by [Roshan Gupta ](https://github.com/Roshangupta157)
 
 ---
 
